@@ -1087,7 +1087,7 @@ function addStatisticsRows(addr, name) {
         table0.appendChild(node0);
     } else {
         if (name.length > 4) name = name.slice(0, 3) + '.';
-        var values = loadValues(stored(addr));
+        var values = loadValues(stored(addr)  || {});
     }
     let node1 = makeStatisticsRowNode(addr, name, ...countCoins(values.history[yest] || ''));
     table1.appendChild(node1);
@@ -1124,7 +1124,7 @@ function saveMonthCoins() {
 
 
 function makeStatisticsRowNode(id, name, a, b1, b2, b3, sum) {
-    if (!id) [a, b1, b2, b3, sum] = ['a', 'b1', 'b2', 'b3', 'sum'];
+    if (!name) [a, b1, b2, b3, sum] = ['a', 'b1', 'b2', 'b3', 'sum'];
     var html = `<tr name="${id||''}"><td>${name||''}</td><td>${a||0}</td> <td>${b1||0}</td><td>${b2||0}</td><td>${b3||0}</td><td>${sum||0}</td></tr>`;
     const template = document.createElement('template');
     template.innerHTML = html;
