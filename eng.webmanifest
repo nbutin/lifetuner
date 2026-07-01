@@ -1,0 +1,25 @@
+{
+  "background_color": "white",
+  "description": "The tool that can make your life more productive and exciting",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icons/app512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/app192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/app48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    }
+  ],
+  "name": "Progressinator",
+  "short_name": "Progressinator",
+  "start_url": "/en.html"
+}
